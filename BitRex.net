@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\006\\BitRex.kicad_sch")
-		(date "2026-12-05T21:25:44")
+		(date "2026-12-05T21:42:25")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -1020,46 +1020,22 @@
 		)
 		(comp
 			(ref "C5")
-			(value "2.2nF/50V")
+			(value "3.9nF/50V")
 			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
-			(description "CAP CER 2200PF 50V C0G/NP0 0805")
+			(description "CAP CER 3900PF 50V C0G/NP0 0805")
 			(fields
-				(field
-					(name "Manufacturer") "CL21C222JBFNNNE")
-				(field
-					(name "Distributor") "D")
-				(field
-					(name "OrderNr") "1276-2993-1-ND")
-				(field
-					(name "Protoflow_Source") "kicad")
 				(field
 					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "CAP CER 2200PF 50V C0G/NP0 0805")
+					(name "Description") "CAP CER 3900PF 50V C0G/NP0 0805")
 			)
 			(libsource
 				(lib "Device")
 				(part "C")
 				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "CL21C222JBFNNNE")
-			)
-			(property
-				(name "Distributor")
-				(value "D")
-			)
-			(property
-				(name "OrderNr")
-				(value "1276-2993-1-ND")
-			)
-			(property
-				(name "Protoflow_Source")
-				(value "kicad")
 			)
 			(property
 				(name "Sheetname")
@@ -7682,24 +7658,20 @@
 		)
 		(comp
 			(ref "R1")
-			(value "66.5k")
+			(value "39.2k")
 			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
-			(description "RES 66.5K OHM 1% 1/8W 0805")
+			(description "RES 39.2K OHM 1% 1/8W 0805")
 			(fields
 				(field
 					(name "Manufacturer")
 				)
-				(field
-					(name "Distributor") "D")
-				(field
-					(name "Protoflow_Source") "kicad")
 				(field
 					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "RES 66.5K OHM 1% 1/8W 0805")
+					(name "Description") "RES 39.2K OHM 1% 1/8W 0805")
 			)
 			(libsource
 				(lib "Device")
@@ -7709,14 +7681,6 @@
 			(property
 				(name "Manufacturer")
 				(value "")
-			)
-			(property
-				(name "Distributor")
-				(value "D")
-			)
-			(property
-				(name "Protoflow_Source")
-				(value "kicad")
 			)
 			(property
 				(name "Sheetname")
