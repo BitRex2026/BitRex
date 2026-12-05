@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\006\\BitRex.kicad_sch")
-		(date "2026-12-05T21:19:34")
+		(date "2026-12-05T21:25:44")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -6709,17 +6709,18 @@
 			(ref "C92")
 			(value "220µ/25V")
 			(footprint "ProtoFlow.pretty:CP_Elec_8x10")
-			(description "CAP ALUM POLY 220UF 20% 16V SMD")
+			(description "CAP ALUM POLY 220UF 20% 25V SMD")
 			(fields
 				(field
-					(name "Manufacturer") "875075355002")
+					(name "Manufacturer")
+				)
 				(field
 					(name "Footprint") "ProtoFlow.pretty:CP_Elec_8x10")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "CAP ALUM POLY 220UF 20% 16V SMD")
+					(name "Description") "CAP ALUM POLY 220UF 20% 25V SMD")
 			)
 			(libsource
 				(lib "Device")
@@ -6728,7 +6729,7 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "875075355002")
+				(value "")
 			)
 			(property
 				(name "Sheetname")
@@ -6829,17 +6830,18 @@
 			(ref "C94")
 			(value "220µ/25V")
 			(footprint "ProtoFlow.pretty:CP_Elec_8x10")
-			(description "CAP ALUM POLY 220UF 20% 16V SMD")
+			(description "CAP ALUM POLY 220UF 20% 25V SMD")
 			(fields
 				(field
-					(name "Manufacturer") "875075355002")
+					(name "Manufacturer")
+				)
 				(field
 					(name "Footprint") "ProtoFlow.pretty:CP_Elec_8x10")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "CAP ALUM POLY 220UF 20% 16V SMD")
+					(name "Description") "CAP ALUM POLY 220UF 20% 25V SMD")
 			)
 			(libsource
 				(lib "Device")
@@ -6848,7 +6850,7 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "875075355002")
+				(value "")
 			)
 			(property
 				(name "Sheetname")
@@ -6949,17 +6951,18 @@
 			(ref "C96")
 			(value "220µ/25V")
 			(footprint "ProtoFlow.pretty:CP_Elec_8x10")
-			(description "CAP ALUM POLY 220UF 20% 16V SMD")
+			(description "CAP ALUM POLY 220UF 20% 25V SMD")
 			(fields
 				(field
-					(name "Manufacturer") "875075355002")
+					(name "Manufacturer")
+				)
 				(field
 					(name "Footprint") "ProtoFlow.pretty:CP_Elec_8x10")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "CAP ALUM POLY 220UF 20% 16V SMD")
+					(name "Description") "CAP ALUM POLY 220UF 20% 25V SMD")
 			)
 			(libsource
 				(lib "Device")
@@ -6968,7 +6971,7 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "875075355002")
+				(value "")
 			)
 			(property
 				(name "Sheetname")
@@ -7910,23 +7913,18 @@
 			(ref "R4")
 			(value "100k")
 			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
-			(description "RES 10K OHM 1% 1/8W 0805")
+			(description "RES 100K OHM 1% 1/8W 0805")
 			(fields
 				(field
-					(name "Manufacturer") "RMCF0805FT10K0")
-				(field
-					(name "Distributor") "D")
-				(field
-					(name "OrderNr") "RMCF0805FT10K0CT-ND")
-				(field
-					(name "Protoflow_Source") "kicad")
+					(name "Manufacturer")
+				)
 				(field
 					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "RES 10K OHM 1% 1/8W 0805")
+					(name "Description") "RES 100K OHM 1% 1/8W 0805")
 			)
 			(libsource
 				(lib "Device")
@@ -7935,19 +7933,7 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "RMCF0805FT10K0")
-			)
-			(property
-				(name "Distributor")
-				(value "D")
-			)
-			(property
-				(name "OrderNr")
-				(value "RMCF0805FT10K0CT-ND")
-			)
-			(property
-				(name "Protoflow_Source")
-				(value "kicad")
+				(value "")
 			)
 			(property
 				(name "Sheetname")

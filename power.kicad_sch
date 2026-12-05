@@ -13672,7 +13672,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 10K OHM 1% 1/8W 0805"
+		(property "Description" "RES 100K OHM 1% 1/8W 0805"
 			(at 48.26 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -13683,40 +13683,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "RMCF0805FT10K0"
-			(at 48.26 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "D"
-			(at 48.26 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "OrderNr" "RMCF0805FT10K0CT-ND"
-			(at 48.26 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
+		(property "Manufacturer" ""
 			(at 48.26 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -24525,7 +24492,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP ALUM POLY 220UF 20% 16V SMD"
+		(property "Description" "CAP ALUM POLY 220UF 20% 25V SMD"
 			(at 372.11 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -24536,7 +24503,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "875075355002"
+		(property "Manufacturer" ""
 			(at 372.11 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -31248,7 +31215,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP ALUM POLY 220UF 20% 16V SMD"
+		(property "Description" "CAP ALUM POLY 220UF 20% 25V SMD"
 			(at 382.27 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -31259,7 +31226,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "875075355002"
+		(property "Manufacturer" ""
 			(at 382.27 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -37513,7 +37480,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP ALUM POLY 220UF 20% 16V SMD"
+		(property "Description" "CAP ALUM POLY 220UF 20% 25V SMD"
 			(at 392.43 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -37524,7 +37491,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "875075355002"
+		(property "Manufacturer" ""
 			(at 392.43 39.37 0)
 			(hide yes)
 			(show_name no)
