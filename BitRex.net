@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\006\\BitRex.kicad_sch")
-		(date "2026-12-05T21:42:25")
+		(date "2026-12-06T11:49:29")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -14923,63 +14923,6 @@
 			)
 		)
 		(comp
-			(ref "R29")
-			(value "1k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "DNP")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "DNP")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "BM1373")
-			)
-			(property
-				(name "Sheetfile")
-				(value "BM1373.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/BM1373/")
-				(tstamps "/4cf9c075-d009-4c35-9949-adda70ae20c7/")
-			)
-			(tstamps "2620edc4-c6ee-41e4-9987-1015f8ba3acc")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "R30")
 			(value "1k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
@@ -15088,60 +15031,6 @@
 			)
 		)
 		(comp
-			(ref "R32")
-			(value "2k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "BM1373")
-			)
-			(property
-				(name "Sheetfile")
-				(value "BM1373.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/BM1373/")
-				(tstamps "/4cf9c075-d009-4c35-9949-adda70ae20c7/")
-			)
-			(tstamps "32a3d812-eeb1-4150-ab9f-995420b321c0")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "R33")
 			(value "10k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
@@ -15181,63 +15070,6 @@
 				(tstamps "/4cf9c075-d009-4c35-9949-adda70ae20c7/")
 			)
 			(tstamps "57c5613c-e145-493a-86a0-2bdcfc418bc5")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R34")
-			(value "1k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "DNP")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "DNP")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "BM1373")
-			)
-			(property
-				(name "Sheetfile")
-				(value "BM1373.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/BM1373/")
-				(tstamps "/4cf9c075-d009-4c35-9949-adda70ae20c7/")
-			)
-			(tstamps "7d3ded09-ae11-4c9a-aa45-4d1419fb4877")
 			(units
 				(unit
 					(name "A")
@@ -15361,60 +15193,6 @@
 			)
 		)
 		(comp
-			(ref "R37")
-			(value "2k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "BM1373")
-			)
-			(property
-				(name "Sheetfile")
-				(value "BM1373.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/BM1373/")
-				(tstamps "/4cf9c075-d009-4c35-9949-adda70ae20c7/")
-			)
-			(tstamps "7695b652-3e75-4be3-9ed6-72984abe25b4")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "R38")
 			(value "1k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
@@ -15469,60 +15247,6 @@
 			)
 		)
 		(comp
-			(ref "R39")
-			(value "2k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "BM1373")
-			)
-			(property
-				(name "Sheetfile")
-				(value "BM1373.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/BM1373/")
-				(tstamps "/4cf9c075-d009-4c35-9949-adda70ae20c7/")
-			)
-			(tstamps "9cd4dbe1-faea-4ff9-b016-1897277bba12")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "R40")
 			(value "10k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
@@ -15562,63 +15286,6 @@
 				(tstamps "/4cf9c075-d009-4c35-9949-adda70ae20c7/")
 			)
 			(tstamps "196f203f-f582-4d53-82f9-2481aecbe85a")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R41")
-			(value "1k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "DNP")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "DNP")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "BM1373")
-			)
-			(property
-				(name "Sheetfile")
-				(value "BM1373.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/BM1373/")
-				(tstamps "/4cf9c075-d009-4c35-9949-adda70ae20c7/")
-			)
-			(tstamps "ad91e116-28b0-4562-8e75-9f77490d64ec")
 			(units
 				(unit
 					(name "A")
@@ -15781,63 +15448,6 @@
 				(tstamps "/4cf9c075-d009-4c35-9949-adda70ae20c7/")
 			)
 			(tstamps "e0ca69ca-7380-47ad-a381-272764f4d640")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R45")
-			(value "1k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "DNP")
-			(fields
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "DNP")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "BM1373")
-			)
-			(property
-				(name "Sheetfile")
-				(value "BM1373.kicad_sch")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/BM1373/")
-				(tstamps "/4cf9c075-d009-4c35-9949-adda70ae20c7/")
-			)
-			(tstamps "72b5eff9-39de-42af-9335-7482001f56cc")
 			(units
 				(unit
 					(name "A")
@@ -21949,18 +21559,8 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R29")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "R30")
 				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R32")
-				(pin "1")
 				(pintype "passive")
 			)
 			(node
@@ -21969,23 +21569,8 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R34")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "R35")
 				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R37")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R39")
-				(pin "1")
 				(pintype "passive")
 			)
 			(node
@@ -21999,22 +21584,12 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R41")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "R42")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
 				(ref "R44")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R45")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -23221,11 +22796,6 @@
 			(name "Net-(U11-NRSTO)")
 			(class "Default")
 			(node
-				(ref "R32")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "U11")
 				(pin "26")
 				(pinfunction "NRSTO_26")
@@ -23262,22 +22832,6 @@
 		)
 		(net
 			(code "82")
-			(name "Net-(U11-ROSC_SEL)")
-			(class "Default")
-			(node
-				(ref "R29")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U11")
-				(pin "10")
-				(pinfunction "ROSC_SEL_10")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "83")
 			(name "Net-(U11-VDD1_0)")
 			(class "Default")
 			(node
@@ -23298,7 +22852,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "83")
 			(name "Net-(U11-VDD1_1)")
 			(class "Default")
 			(node
@@ -23319,7 +22873,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "84")
 			(name "Net-(U11-VDD2_0)")
 			(class "Default")
 			(node
@@ -23340,7 +22894,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "85")
 			(name "Net-(U11-VDD2_1)")
 			(class "Default")
 			(node
@@ -23361,7 +22915,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "86")
 			(name "Net-(U11-VDD3_0)")
 			(class "Default")
 			(node
@@ -23382,7 +22936,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "87")
 			(name "Net-(U11-VDD3_1)")
 			(class "Default")
 			(node
@@ -23403,7 +22957,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "88")
 			(name "Net-(U12-BO)")
 			(class "Default")
 			(node
@@ -23425,7 +22979,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "89")
 			(name "Net-(U12-CLKO)")
 			(class "Default")
 			(node
@@ -23442,7 +22996,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "90")
 			(name "Net-(U12-CO)")
 			(class "Default")
 			(node
@@ -23459,7 +23013,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "91")
 			(name "Net-(U12-LITE_PAD)")
 			(class "Default")
 			(node
@@ -23475,14 +23029,9 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "92")
 			(name "Net-(U12-NRSTO)")
 			(class "Default")
-			(node
-				(ref "R37")
-				(pin "2")
-				(pintype "passive")
-			)
 			(node
 				(ref "U12")
 				(pin "26")
@@ -23497,7 +23046,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "93")
 			(name "Net-(U12-RI)")
 			(class "Default")
 			(node
@@ -23519,23 +23068,7 @@
 			)
 		)
 		(net
-			(code "95")
-			(name "Net-(U12-ROSC_SEL)")
-			(class "Default")
-			(node
-				(ref "R34")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U12")
-				(pin "10")
-				(pinfunction "ROSC_SEL_10")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "96")
+			(code "94")
 			(name "Net-(U12-VDD1_0)")
 			(class "Default")
 			(node
@@ -23556,7 +23089,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "95")
 			(name "Net-(U12-VDD1_1)")
 			(class "Default")
 			(node
@@ -23577,7 +23110,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "96")
 			(name "Net-(U12-VDD2_0)")
 			(class "Default")
 			(node
@@ -23598,7 +23131,7 @@
 			)
 		)
 		(net
-			(code "99")
+			(code "97")
 			(name "Net-(U12-VDD2_1)")
 			(class "Default")
 			(node
@@ -23619,7 +23152,7 @@
 			)
 		)
 		(net
-			(code "100")
+			(code "98")
 			(name "Net-(U12-VDD3_0)")
 			(class "Default")
 			(node
@@ -23640,7 +23173,7 @@
 			)
 		)
 		(net
-			(code "101")
+			(code "99")
 			(name "Net-(U12-VDD3_1)")
 			(class "Default")
 			(node
@@ -23661,7 +23194,7 @@
 			)
 		)
 		(net
-			(code "102")
+			(code "100")
 			(name "Net-(U13-BO)")
 			(class "Default")
 			(node
@@ -23683,7 +23216,7 @@
 			)
 		)
 		(net
-			(code "103")
+			(code "101")
 			(name "Net-(U13-CLKO)")
 			(class "Default")
 			(node
@@ -23700,7 +23233,7 @@
 			)
 		)
 		(net
-			(code "104")
+			(code "102")
 			(name "Net-(U13-CO)")
 			(class "Default")
 			(node
@@ -23717,7 +23250,7 @@
 			)
 		)
 		(net
-			(code "105")
+			(code "103")
 			(name "Net-(U13-LITE_PAD)")
 			(class "Default")
 			(node
@@ -23733,14 +23266,9 @@
 			)
 		)
 		(net
-			(code "106")
+			(code "104")
 			(name "Net-(U13-NRSTO)")
 			(class "Default")
-			(node
-				(ref "R39")
-				(pin "2")
-				(pintype "passive")
-			)
 			(node
 				(ref "U13")
 				(pin "26")
@@ -23755,7 +23283,7 @@
 			)
 		)
 		(net
-			(code "107")
+			(code "105")
 			(name "Net-(U13-RI)")
 			(class "Default")
 			(node
@@ -23777,23 +23305,7 @@
 			)
 		)
 		(net
-			(code "108")
-			(name "Net-(U13-ROSC_SEL)")
-			(class "Default")
-			(node
-				(ref "R45")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U13")
-				(pin "10")
-				(pinfunction "ROSC_SEL_10")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "109")
+			(code "106")
 			(name "Net-(U13-VDD1_0)")
 			(class "Default")
 			(node
@@ -23814,7 +23326,7 @@
 			)
 		)
 		(net
-			(code "110")
+			(code "107")
 			(name "Net-(U13-VDD1_1)")
 			(class "Default")
 			(node
@@ -23835,7 +23347,7 @@
 			)
 		)
 		(net
-			(code "111")
+			(code "108")
 			(name "Net-(U13-VDD2_0)")
 			(class "Default")
 			(node
@@ -23856,7 +23368,7 @@
 			)
 		)
 		(net
-			(code "112")
+			(code "109")
 			(name "Net-(U13-VDD2_1)")
 			(class "Default")
 			(node
@@ -23877,7 +23389,7 @@
 			)
 		)
 		(net
-			(code "113")
+			(code "110")
 			(name "Net-(U13-VDD3_0)")
 			(class "Default")
 			(node
@@ -23898,7 +23410,7 @@
 			)
 		)
 		(net
-			(code "114")
+			(code "111")
 			(name "Net-(U13-VDD3_1)")
 			(class "Default")
 			(node
@@ -23919,7 +23431,7 @@
 			)
 		)
 		(net
-			(code "115")
+			(code "112")
 			(name "Net-(U14-LITE_PAD)")
 			(class "Default")
 			(node
@@ -23935,7 +23447,7 @@
 			)
 		)
 		(net
-			(code "116")
+			(code "113")
 			(name "Net-(U14-RI)")
 			(class "Default")
 			(node
@@ -23951,23 +23463,7 @@
 			)
 		)
 		(net
-			(code "117")
-			(name "Net-(U14-ROSC_SEL)")
-			(class "Default")
-			(node
-				(ref "R41")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U14")
-				(pin "10")
-				(pinfunction "ROSC_SEL_10")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "118")
+			(code "114")
 			(name "Net-(U14-VDD1_0)")
 			(class "Default")
 			(node
@@ -23988,7 +23484,7 @@
 			)
 		)
 		(net
-			(code "119")
+			(code "115")
 			(name "Net-(U14-VDD1_1)")
 			(class "Default")
 			(node
@@ -24009,7 +23505,7 @@
 			)
 		)
 		(net
-			(code "120")
+			(code "116")
 			(name "Net-(U14-VDD2_0)")
 			(class "Default")
 			(node
@@ -24030,7 +23526,7 @@
 			)
 		)
 		(net
-			(code "121")
+			(code "117")
 			(name "Net-(U14-VDD2_1)")
 			(class "Default")
 			(node
@@ -24051,7 +23547,7 @@
 			)
 		)
 		(net
-			(code "122")
+			(code "118")
 			(name "Net-(U14-VDD3_0)")
 			(class "Default")
 			(node
@@ -24072,7 +23568,7 @@
 			)
 		)
 		(net
-			(code "123")
+			(code "119")
 			(name "Net-(U14-VDD3_1)")
 			(class "Default")
 			(node
@@ -24093,7 +23589,7 @@
 			)
 		)
 		(net
-			(code "124")
+			(code "120")
 			(name "Net-(U17-A1)")
 			(class "Default")
 			(node
@@ -24110,7 +23606,7 @@
 			)
 		)
 		(net
-			(code "125")
+			(code "121")
 			(name "Net-(U17-A2)")
 			(class "Default")
 			(node
@@ -24127,7 +23623,7 @@
 			)
 		)
 		(net
-			(code "126")
+			(code "122")
 			(name "VDD")
 			(class "Default")
 			(node
@@ -24405,7 +23901,7 @@
 			)
 		)
 		(net
-			(code "127")
+			(code "123")
 			(name "unconnected-(U2-F-IMAX-Pad32)")
 			(class "Default")
 			(node
@@ -24416,7 +23912,7 @@
 			)
 		)
 		(net
-			(code "128")
+			(code "124")
 			(name "unconnected-(U2-NC-Pad7)")
 			(class "Default")
 			(node
@@ -24427,7 +23923,7 @@
 			)
 		)
 		(net
-			(code "129")
+			(code "125")
 			(name "unconnected-(U2-NC-Pad8)")
 			(class "Default")
 			(node
@@ -24438,7 +23934,7 @@
 			)
 		)
 		(net
-			(code "130")
+			(code "126")
 			(name "unconnected-(U2-NC-Pad33)")
 			(class "Default")
 			(node
@@ -24449,7 +23945,7 @@
 			)
 		)
 		(net
-			(code "131")
+			(code "127")
 			(name "unconnected-(U2-NC-Pad34)")
 			(class "Default")
 			(node
@@ -24460,7 +23956,7 @@
 			)
 		)
 		(net
-			(code "132")
+			(code "128")
 			(name "unconnected-(U2-O-USR-Pad30)")
 			(class "Default")
 			(node
@@ -24471,7 +23967,7 @@
 			)
 		)
 		(net
-			(code "133")
+			(code "129")
 			(name "unconnected-(U2-OCL-R-Pad1)")
 			(class "Default")
 			(node
@@ -24482,7 +23978,7 @@
 			)
 		)
 		(net
-			(code "134")
+			(code "130")
 			(name "unconnected-(U2-SLEW-MODE-Pad29)")
 			(class "Default")
 			(node
@@ -24493,7 +23989,7 @@
 			)
 		)
 		(net
-			(code "135")
+			(code "131")
 			(name "unconnected-(U2-VBOOT-Pad31)")
 			(class "Default")
 			(node
@@ -24504,7 +24000,7 @@
 			)
 		)
 		(net
-			(code "136")
+			(code "132")
 			(name "unconnected-(U2-{slash}PMB_ALERT-Pad25)")
 			(class "Default")
 			(node
@@ -24515,7 +24011,7 @@
 			)
 		)
 		(net
-			(code "137")
+			(code "133")
 			(name "unconnected-(U2-{slash}VR_FAULT-Pad27)")
 			(class "Default")
 			(node
@@ -24526,7 +24022,7 @@
 			)
 		)
 		(net
-			(code "138")
+			(code "134")
 			(name "unconnected-(U2-{slash}VR_HOT-Pad19)")
 			(class "Default")
 			(node
@@ -24537,7 +24033,7 @@
 			)
 		)
 		(net
-			(code "139")
+			(code "135")
 			(name "unconnected-(U3-PG-Pad4)")
 			(class "Default")
 			(node
@@ -24548,7 +24044,7 @@
 			)
 		)
 		(net
-			(code "140")
+			(code "136")
 			(name "unconnected-(U4-PG-Pad4)")
 			(class "Default")
 			(node
@@ -24559,7 +24055,7 @@
 			)
 		)
 		(net
-			(code "141")
+			(code "137")
 			(name "unconnected-(U11-INV_CLKO-Pad12)")
 			(class "Default")
 			(node
@@ -24570,7 +24066,7 @@
 			)
 		)
 		(net
-			(code "142")
+			(code "138")
 			(name "unconnected-(U11-PIN_MODE-Pad19)")
 			(class "Default")
 			(node
@@ -24581,7 +24077,18 @@
 			)
 		)
 		(net
-			(code "143")
+			(code "139")
+			(name "unconnected-(U11-ROSC_SEL-Pad10)")
+			(class "Default")
+			(node
+				(ref "U11")
+				(pin "10")
+				(pinfunction "ROSC_SEL_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "140")
 			(name "unconnected-(U11-TEMP_N-Pad21)")
 			(class "Default")
 			(node
@@ -24592,7 +24099,7 @@
 			)
 		)
 		(net
-			(code "144")
+			(code "141")
 			(name "unconnected-(U11-TEMP_P-Pad20)")
 			(class "Default")
 			(node
@@ -24603,7 +24110,7 @@
 			)
 		)
 		(net
-			(code "145")
+			(code "142")
 			(name "unconnected-(U12-INV_CLKO-Pad12)")
 			(class "Default")
 			(node
@@ -24614,7 +24121,7 @@
 			)
 		)
 		(net
-			(code "146")
+			(code "143")
 			(name "unconnected-(U12-PIN_MODE-Pad19)")
 			(class "Default")
 			(node
@@ -24625,7 +24132,18 @@
 			)
 		)
 		(net
-			(code "147")
+			(code "144")
+			(name "unconnected-(U12-ROSC_SEL-Pad10)")
+			(class "Default")
+			(node
+				(ref "U12")
+				(pin "10")
+				(pinfunction "ROSC_SEL_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "145")
 			(name "unconnected-(U12-TEMP_N-Pad21)")
 			(class "Default")
 			(node
@@ -24636,7 +24154,7 @@
 			)
 		)
 		(net
-			(code "148")
+			(code "146")
 			(name "unconnected-(U12-TEMP_P-Pad20)")
 			(class "Default")
 			(node
@@ -24647,7 +24165,7 @@
 			)
 		)
 		(net
-			(code "149")
+			(code "147")
 			(name "unconnected-(U13-INV_CLKO-Pad12)")
 			(class "Default")
 			(node
@@ -24658,7 +24176,7 @@
 			)
 		)
 		(net
-			(code "150")
+			(code "148")
 			(name "unconnected-(U13-PIN_MODE-Pad19)")
 			(class "Default")
 			(node
@@ -24669,7 +24187,18 @@
 			)
 		)
 		(net
-			(code "151")
+			(code "149")
+			(name "unconnected-(U13-ROSC_SEL-Pad10)")
+			(class "Default")
+			(node
+				(ref "U13")
+				(pin "10")
+				(pinfunction "ROSC_SEL_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "150")
 			(name "unconnected-(U13-TEMP_N-Pad21)")
 			(class "Default")
 			(node
@@ -24680,7 +24209,7 @@
 			)
 		)
 		(net
-			(code "152")
+			(code "151")
 			(name "unconnected-(U13-TEMP_P-Pad20)")
 			(class "Default")
 			(node
@@ -24691,7 +24220,7 @@
 			)
 		)
 		(net
-			(code "153")
+			(code "152")
 			(name "unconnected-(U14-BO-Pad22)")
 			(class "Default")
 			(node
@@ -24702,7 +24231,7 @@
 			)
 		)
 		(net
-			(code "154")
+			(code "153")
 			(name "unconnected-(U14-CLKO-Pad23)")
 			(class "Default")
 			(node
@@ -24713,7 +24242,7 @@
 			)
 		)
 		(net
-			(code "155")
+			(code "154")
 			(name "unconnected-(U14-CO-Pad25)")
 			(class "Default")
 			(node
@@ -24724,7 +24253,7 @@
 			)
 		)
 		(net
-			(code "156")
+			(code "155")
 			(name "unconnected-(U14-INV_CLKO-Pad12)")
 			(class "Default")
 			(node
@@ -24735,7 +24264,7 @@
 			)
 		)
 		(net
-			(code "157")
+			(code "156")
 			(name "unconnected-(U14-NRSTO-Pad26)")
 			(class "Default")
 			(node
@@ -24746,7 +24275,7 @@
 			)
 		)
 		(net
-			(code "158")
+			(code "157")
 			(name "unconnected-(U14-PIN_MODE-Pad19)")
 			(class "Default")
 			(node
@@ -24754,6 +24283,17 @@
 				(pin "19")
 				(pinfunction "PIN_MODE_19")
 				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "158")
+			(name "unconnected-(U14-ROSC_SEL-Pad10)")
+			(class "Default")
+			(node
+				(ref "U14")
+				(pin "10")
+				(pinfunction "ROSC_SEL_10")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
