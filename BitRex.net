@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\006\\BitRex.kicad_sch")
-		(date "2026-12-06T20:14:29")
+		(date "2026-12-06T20:24:29")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -9867,14 +9867,14 @@
 		(comp
 			(ref "U2")
 			(value "TPS53647")
-			(footprint "Package_DFN_QFN:QFN-40-1EP_6x6mm_P0.5mm_EP4.6x4.6mm_ThermalVias")
+			(footprint "My_Library:Texas_RHA0040B_VQFN-40-1EP_6x6mm_P0.5mm_EP4.15x4.15mm_ThermalVias")
 			(fields
 				(field
 					(name "Manufacturer") "TPS53647RTAT")
 				(field
 					(name "DigiKey") "296-42281-1-ND")
 				(field
-					(name "Footprint") "Package_DFN_QFN:QFN-40-1EP_6x6mm_P0.5mm_EP4.6x4.6mm_ThermalVias")
+					(name "Footprint") "My_Library:Texas_RHA0040B_VQFN-40-1EP_6x6mm_P0.5mm_EP4.15x4.15mm_ThermalVias")
 				(field
 					(name "Datasheet")
 				)
