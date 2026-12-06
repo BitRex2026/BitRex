@@ -11197,6 +11197,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "T491A226K010AT"
+			(at 280.67 264.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "564a6a5b-624d-4e9a-a6ef-b1fcbe424356")
 		)
@@ -11266,7 +11277,7 @@
 				)
 			)
 		)
-		(property "Description" "Solder Jumper, 2-pole, open"
+		(property "Description" "Solder Jumper, 2-pole,after test close"
 			(at 88.9 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -20930,7 +20941,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "CRCW08052R20FKEAHP"
 			(at 119.38 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -24528,7 +24539,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "EEH-ZA1E221P"
 			(at 372.11 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -26649,7 +26660,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "CRCW08052R20FKEAHP"
 			(at 119.38 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -31158,7 +31169,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "EEH-ZA1E221P"
 			(at 382.27 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -37423,7 +37434,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "EEH-ZA1E221P"
 			(at 392.43 39.37 0)
 			(hide yes)
 			(show_name no)

@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\006\\BitRex.kicad_sch")
-		(date "2026-12-06T18:25:23")
+		(date "2026-12-06T19:10:09")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -4212,6 +4212,8 @@
 			(description "CAP Tantalum,22µF/10V Ultra-low ESR")
 			(fields
 				(field
+					(name "Manufacturer") "T491A226K010AT")
+				(field
 					(name "Footprint") "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A")
 				(field
 					(name "Datasheet")
@@ -4223,6 +4225,10 @@
 				(lib "Device")
 				(part "C_Polarized")
 				(description "Polarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "T491A226K010AT")
 			)
 			(property
 				(name "Sheetname")
@@ -6682,8 +6688,7 @@
 			(description "CAP ALUM POLY 220UF 20% 25V SMD")
 			(fields
 				(field
-					(name "Manufacturer")
-				)
+					(name "Manufacturer") "EEH-ZA1E221P")
 				(field
 					(name "Footprint") "ProtoFlow.pretty:CP_Elec_8x10")
 				(field
@@ -6699,7 +6704,7 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "")
+				(value "EEH-ZA1E221P")
 			)
 			(property
 				(name "Sheetname")
@@ -6803,8 +6808,7 @@
 			(description "CAP ALUM POLY 220UF 20% 25V SMD")
 			(fields
 				(field
-					(name "Manufacturer")
-				)
+					(name "Manufacturer") "EEH-ZA1E221P")
 				(field
 					(name "Footprint") "ProtoFlow.pretty:CP_Elec_8x10")
 				(field
@@ -6820,7 +6824,7 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "")
+				(value "EEH-ZA1E221P")
 			)
 			(property
 				(name "Sheetname")
@@ -6924,8 +6928,7 @@
 			(description "CAP ALUM POLY 220UF 20% 25V SMD")
 			(fields
 				(field
-					(name "Manufacturer")
-				)
+					(name "Manufacturer") "EEH-ZA1E221P")
 				(field
 					(name "Footprint") "ProtoFlow.pretty:CP_Elec_8x10")
 				(field
@@ -6941,7 +6944,7 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "")
+				(value "EEH-ZA1E221P")
 			)
 			(property
 				(name "Sheetname")
@@ -7120,7 +7123,7 @@
 			(ref "JP1")
 			(value "SolderJumper_2_Open")
 			(footprint "ProtoFlow.pretty:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
-			(description "Solder Jumper, 2-pole, open")
+			(description "Solder Jumper, 2-pole,after test close")
 			(fields
 				(field
 					(name "Distributor") "-")
@@ -7132,7 +7135,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Solder Jumper, 2-pole, open")
+					(name "Description") "Solder Jumper, 2-pole,after test close")
 			)
 			(libsource
 				(lib "Jumper")
@@ -8378,8 +8381,7 @@
 			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
 			(fields
 				(field
-					(name "Manufacturer")
-				)
+					(name "Manufacturer") "CRCW08052R20FKEAHP")
 				(field
 					(name "Distributor") "D")
 				(field
@@ -8400,7 +8402,7 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "")
+				(value "CRCW08052R20FKEAHP")
 			)
 			(property
 				(name "Distributor")
@@ -8451,8 +8453,7 @@
 			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
 			(fields
 				(field
-					(name "Manufacturer")
-				)
+					(name "Manufacturer") "CRCW08052R20FKEAHP")
 				(field
 					(name "Distributor") "D")
 				(field
@@ -8473,7 +8474,7 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "")
+				(value "CRCW08052R20FKEAHP")
 			)
 			(property
 				(name "Distributor")
