@@ -4508,7 +4508,7 @@
 				)
 			)
 		)
-		(property "Value" "TMP1075"
+		(property "Value" "TMP1075N-DRL"
 			(at 195.58 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5546,7 +5546,7 @@
 				)
 			)
 		)
-		(property "Value" "TMP1075"
+		(property "Value" "TMP1075N-DRL"
 			(at 195.58 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)

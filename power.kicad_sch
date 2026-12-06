@@ -17202,8 +17202,8 @@
 				)
 			)
 		)
-		(property "Value" "16.5k"
-			(at 133.35 41.91 90)
+		(property "Value" "16.5k 1%"
+			(at 132.842 39.624 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28701,7 +28701,7 @@
 		(dnp no)
 		(uuid "9d389f26-8523-4195-86fd-c9db8a56d2ff")
 		(property "Reference" "R15"
-			(at 130.81 52.07 90)
+			(at 130.81 52.832 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28710,8 +28710,8 @@
 				)
 			)
 		)
-		(property "Value" "24.3k"
-			(at 133.35 52.07 90)
+		(property "Value" "24.3k 1%"
+			(at 132.842 50.292 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

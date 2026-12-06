@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\006\\BitRex.kicad_sch")
-		(date "2026-12-06T18:09:12")
+		(date "2026-12-06T18:25:23")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -303,7 +303,7 @@
 		)
 		(comp
 			(ref "C2")
-			(value "10µ/16V")
+			(value "10µ/25V")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
@@ -8598,7 +8598,7 @@
 		)
 		(comp
 			(ref "R14")
-			(value "16.5k")
+			(value "16.5k 1%")
 			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
 			(description "RES SMD 16.5K OHM 1% 1/8W 0805")
 			(fields
@@ -8676,7 +8676,7 @@
 		)
 		(comp
 			(ref "R15")
-			(value "24.3k")
+			(value "24.3k 1%")
 			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
 			(description "RES 24.3K OHM 1% 1/8W 0805")
 			(fields
@@ -17412,7 +17412,7 @@
 		)
 		(comp
 			(ref "U19")
-			(value "TMP1075")
+			(value "TMP1075N-DRL")
 			(footprint "My_Library:TMP1075-DRL")
 			(fields
 				(field
@@ -17488,7 +17488,7 @@
 		)
 		(comp
 			(ref "U20")
-			(value "TMP1075")
+			(value "TMP1075N-DRL")
 			(footprint "My_Library:TMP1075-DRL")
 			(fields
 				(field

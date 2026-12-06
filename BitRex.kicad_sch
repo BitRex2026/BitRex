@@ -3562,7 +3562,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10µ/16V"
+		(property "Value" "10µ/25V"
 			(at 66.04 56.642 90)
 			(show_name no)
 			(do_not_autoplace no)
