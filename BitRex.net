@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\006\\BitRex.kicad_sch")
-		(date "2026-12-06T19:57:00")
+		(date "2026-12-06T20:14:29")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -557,12 +557,14 @@
 		)
 		(comp
 			(ref "F1")
-			(value "Fuse/15A")
+			(value "12V/15A")
 			(footprint "My_Library:Fuseholder_Blade_Mini_Keystone_3568")
 			(description "Fuse")
 			(fields
 				(field
-					(name "Manufacturer") "F992-ND")
+					(name "Manufacturer") "0297015.WXNV")
+				(field
+					(name "DigiKey") "F992-ND")
 				(field
 					(name "Footprint") "My_Library:Fuseholder_Blade_Mini_Keystone_3568")
 				(field
@@ -578,6 +580,10 @@
 			)
 			(property
 				(name "Manufacturer")
+				(value "0297015.WXNV")
+			)
+			(property
+				(name "DigiKey")
 				(value "F992-ND")
 			)
 			(property
@@ -1553,7 +1559,7 @@
 		(comp
 			(ref "C12")
 			(value "1nF/100V")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 1000PF 100V X7R 0805")
 			(fields
 				(field
@@ -1565,7 +1571,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1709,7 +1715,7 @@
 		(comp
 			(ref "C14")
 			(value "330nF/25V")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
 			(description "CAP CER 0805 330NF 25V X7R 10%")
 			(fields
 				(field
@@ -1721,7 +1727,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9861,14 +9867,14 @@
 		(comp
 			(ref "U2")
 			(value "TPS53647")
-			(footprint "My_Library:LQFP-48_7x7mm_P0.5mm")
+			(footprint "Package_DFN_QFN:QFN-40-1EP_6x6mm_P0.5mm_EP4.6x4.6mm_ThermalVias")
 			(fields
 				(field
-					(name "Protoflow_Source") "kicad")
+					(name "Manufacturer") "TPS53647RTAT")
 				(field
-					(name "Manufacturer") "296-42281-1-ND")
+					(name "DigiKey") "296-42281-1-ND")
 				(field
-					(name "Footprint") "My_Library:LQFP-48_7x7mm_P0.5mm")
+					(name "Footprint") "Package_DFN_QFN:QFN-40-1EP_6x6mm_P0.5mm_EP4.6x4.6mm_ThermalVias")
 				(field
 					(name "Datasheet")
 				)
@@ -9882,11 +9888,11 @@
 				(description "")
 			)
 			(property
-				(name "Protoflow_Source")
-				(value "kicad")
+				(name "Manufacturer")
+				(value "TPS53647RTAT")
 			)
 			(property
-				(name "Manufacturer")
+				(name "DigiKey")
 				(value "296-42281-1-ND")
 			)
 			(property

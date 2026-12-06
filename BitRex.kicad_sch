@@ -3482,7 +3482,7 @@
 				)
 			)
 		)
-		(property "Value" "Fuse/15A"
+		(property "Value" "12V/15A"
 			(at 43.18 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3525,7 +3525,18 @@
 				)
 			)
 		)
-		(property "Manufacturer" "F992-ND"
+		(property "Manufacturer" "0297015.WXNV"
+			(at 43.18 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey" "F992-ND"
 			(at 43.18 52.07 90)
 			(hide yes)
 			(show_name no)

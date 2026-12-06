@@ -17444,7 +17444,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "My_Library:LQFP-48_7x7mm_P0.5mm"
+		(property "Footprint" "Package_DFN_QFN:QFN-40-1EP_6x6mm_P0.5mm_EP4.6x4.6mm_ThermalVias"
 			(at 93.98 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -17477,7 +17477,7 @@
 				)
 			)
 		)
-		(property "Protoflow_Source" "kicad"
+		(property "Manufacturer" "TPS53647RTAT"
 			(at 93.98 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -17488,7 +17488,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "296-42281-1-ND"
+		(property "DigiKey" "296-42281-1-ND"
 			(at 93.98 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -24007,7 +24007,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 86.36 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -25215,7 +25215,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 71.12 106.68 0)
 			(hide yes)
 			(show_name no)
