@@ -11132,6 +11132,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 280.67 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "01db2d53-280f-4db1-9cf5-5f967473eb0f")
+		(property "Reference" "C52"
+			(at 275.844 268.986 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22µF/10V"
+			(at 277.622 268.986 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+			(at 281.6352 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 280.67 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP Tantalum,22µF/10V Ultra-low ESR"
+			(at 280.67 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "564a6a5b-624d-4e9a-a6ef-b1fcbe424356")
+		)
+		(pin "2"
+			(uuid "f7844095-5281-4ae7-a4ac-9af720358660")
+		)
+		(instances
+			(project "BitRex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
+					(reference "C52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 88.9 248.92 0)
 		(unit 1)
@@ -14605,7 +14686,7 @@
 				)
 			)
 		)
-		(property "Description" "Solder Jumper, 2-pole, open"
+		(property "Description" "Solder Jumper, 2-pole,after test should be close"
 			(at 152.4 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -20915,7 +20996,7 @@
 		(dnp no)
 		(uuid "4e64ce97-eb3b-4468-a9ef-68716953778a")
 		(property "Reference" "C58"
-			(at 284.48 267.462 90)
+			(at 292.862 267.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20926,7 +21007,7 @@
 			)
 		)
 		(property "Value" "100nF/50V"
-			(at 286.512 267.97 90)
+			(at 294.894 267.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25454,7 +25535,6 @@
 		)
 		(property "Value" "AMS1117-3.3"
 			(at 269.24 251.46 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26713,98 +26793,6 @@
 			(project "BitRex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
 					(reference "#PWR052")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 280.67 264.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "84dfd32f-00e3-4582-8473-e35684ca9bf2")
-		(property "Reference" "C52"
-			(at 274.828 270.256 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "10µF/25V"
-			(at 277.114 271.272 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 280.67 264.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 280.67 264.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 10UF 25V X7R 0603"
-			(at 280.67 264.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 280.67 264.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "81cc0438-ad23-4e03-894d-f55ed98b944c")
-		)
-		(pin "2"
-			(uuid "283778e6-5abc-403f-810e-0a7e90107010")
-		)
-		(instances
-			(project "BitRex"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C52")
 					(unit 1)
 				)
 			)

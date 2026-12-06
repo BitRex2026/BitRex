@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\006\\BitRex.kicad_sch")
-		(date "2026-12-06T11:49:29")
+		(date "2026-12-06T18:09:12")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -4207,28 +4207,22 @@
 		)
 		(comp
 			(ref "C52")
-			(value "10µF/25V")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "CAP CER 10UF 25V X7R 0603")
+			(value "22µF/10V")
+			(footprint "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A")
+			(description "CAP Tantalum,22µF/10V Ultra-low ESR")
 			(fields
 				(field
-					(name "Protoflow_Source") "kicad")
-				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "CAP CER 10UF 25V X7R 0603")
+					(name "Description") "CAP Tantalum,22µF/10V Ultra-low ESR")
 			)
 			(libsource
 				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Protoflow_Source")
-				(value "kicad")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
 			)
 			(property
 				(name "Sheetname")
@@ -4244,13 +4238,13 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "C_*")
+				(value "CP_*")
 			)
 			(sheetpath
 				(names "/Power/")
 				(tstamps "/8ec0a9c6-2b78-44ef-a83d-9047d2828409/")
 			)
-			(tstamps "84dfd32f-00e3-4582-8473-e35684ca9bf2")
+			(tstamps "01db2d53-280f-4db1-9cf5-5f967473eb0f")
 			(units
 				(unit
 					(name "A")
@@ -7198,7 +7192,7 @@
 			(ref "JP2")
 			(value "PWR_EN")
 			(footprint "ProtoFlow.pretty:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
-			(description "Solder Jumper, 2-pole, open")
+			(description "Solder Jumper, 2-pole,after test should be close")
 			(fields
 				(field
 					(name "Distributor") "-")
@@ -7210,7 +7204,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Solder Jumper, 2-pole, open")
+					(name "Description") "Solder Jumper, 2-pole,after test should be close")
 			)
 			(libsource
 				(lib "Jumper")
@@ -15520,7 +15514,6 @@
 			(ref "U10")
 			(value "25MHz")
 			(footprint "My_Library:Oscillator_SMD_EuroQuartz_XO32-4Pin_3.2x2.5mm")
-			(datasheet "https://abracon.com/Oscillators/ASDMB.pdf")
 			(fields
 				(field
 					(name "Distributor") "D")
@@ -15531,7 +15524,8 @@
 				(field
 					(name "Footprint") "My_Library:Oscillator_SMD_EuroQuartz_XO32-4Pin_3.2x2.5mm")
 				(field
-					(name "Datasheet") "https://abracon.com/Oscillators/ASDMB.pdf")
+					(name "Datasheet")
+				)
 				(field
 					(name "Description")
 				)

@@ -15323,7 +15323,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://abracon.com/Oscillators/ASDMB.pdf"
+		(property "Datasheet" ""
 			(at 67.31 57.15 0)
 			(hide yes)
 			(show_name no)
