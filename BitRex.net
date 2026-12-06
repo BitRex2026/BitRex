@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\006\\BitRex.kicad_sch")
-		(date "2026-12-06T19:16:37")
+		(date "2026-12-06T19:57:00")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -949,7 +949,7 @@
 		(comp
 			(ref "C4")
 			(value "10µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
 			(description "CAP CER 10UF 25V X5R 0805")
 			(fields
 				(field
@@ -961,7 +961,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1027,11 +1027,11 @@
 		(comp
 			(ref "C5")
 			(value "3.9nF/50V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
 			(description "CAP CER 3900PF 50V C0G/NP0 0805")
 			(fields
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1081,7 +1081,7 @@
 		(comp
 			(ref "C6")
 			(value "22pF/50V")
-			(footprint "ProtoFlow.pretty:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(description "CAP CER 22PF 50V C0G/NP0 0603")
 			(fields
 				(field
@@ -1093,7 +1093,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1159,7 +1159,7 @@
 		(comp
 			(ref "C7")
 			(value "22pF/50V")
-			(footprint "ProtoFlow.pretty:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(description "CAP CER 22PF 50V C0G/NP0 0603")
 			(fields
 				(field
@@ -1171,7 +1171,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1237,7 +1237,7 @@
 		(comp
 			(ref "C8")
 			(value "22pF/50V")
-			(footprint "ProtoFlow.pretty:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(description "CAP CER 22PF 50V C0G/NP0 0603")
 			(fields
 				(field
@@ -1249,7 +1249,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1315,7 +1315,7 @@
 		(comp
 			(ref "C9")
 			(value "1nF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 1nF 25V X7R 0805")
 			(fields
 				(field
@@ -1331,7 +1331,7 @@
 					(name "Protoflow_Source")
 				)
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1397,7 +1397,7 @@
 		(comp
 			(ref "C10")
 			(value "10nF/10V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 10000PF 10V X7R 0805")
 			(fields
 				(field
@@ -1409,7 +1409,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1475,7 +1475,7 @@
 		(comp
 			(ref "C11")
 			(value "12pF/100V")
-			(footprint "ProtoFlow.pretty:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(description "CAP CER 12PF 100V C0G/NP0 0603")
 			(fields
 				(field
@@ -1487,7 +1487,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1553,7 +1553,7 @@
 		(comp
 			(ref "C12")
 			(value "1nF/100V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(description "CAP CER 1000PF 100V X7R 0805")
 			(fields
 				(field
@@ -1565,7 +1565,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1631,7 +1631,7 @@
 		(comp
 			(ref "C13")
 			(value "22µF/16V")
-			(footprint "ProtoFlow.pretty:C_1206_3216Metric")
+			(footprint "My_Library:C_1206_3216Metric")
 			(description "CAP CER 22UF 16V X5R 1206")
 			(fields
 				(field
@@ -1643,7 +1643,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_1206_3216Metric")
+					(name "Footprint") "My_Library:C_1206_3216Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1709,7 +1709,7 @@
 		(comp
 			(ref "C14")
 			(value "330nF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(description "CAP CER 0805 330NF 25V X7R 10%")
 			(fields
 				(field
@@ -1721,7 +1721,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1787,7 +1787,7 @@
 		(comp
 			(ref "C15")
 			(value "1µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 1UF 25V X7R 0805")
 			(fields
 				(field
@@ -1799,7 +1799,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1865,7 +1865,7 @@
 		(comp
 			(ref "C16")
 			(value "4.7µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 4.7µF 25V X5R 0805")
 			(fields
 				(field
@@ -1876,7 +1876,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1938,7 +1938,7 @@
 		(comp
 			(ref "C17")
 			(value "1µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 1µF 25V X7R 0805")
 			(fields
 				(field
@@ -1949,7 +1949,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2011,7 +2011,7 @@
 		(comp
 			(ref "C18")
 			(value "100nF/50V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 0.1UF 50V X7R 0805")
 			(fields
 				(field
@@ -2023,7 +2023,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2089,7 +2089,7 @@
 		(comp
 			(ref "C19")
 			(value "1nF/100V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 1000PF 100V X7R 0805")
 			(fields
 				(field
@@ -2101,7 +2101,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2167,7 +2167,7 @@
 		(comp
 			(ref "C20")
 			(value "1µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 1UF 25V X7R 0805")
 			(fields
 				(field
@@ -2179,7 +2179,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2245,7 +2245,7 @@
 		(comp
 			(ref "C21")
 			(value "100nF/50V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 0.1UF 50V X7R 0805")
 			(fields
 				(field
@@ -2257,7 +2257,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2563,7 +2563,7 @@
 		(comp
 			(ref "C26")
 			(value "2.2µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 2.2UF 25V X5R 0805")
 			(fields
 				(field
@@ -2575,7 +2575,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2641,7 +2641,7 @@
 		(comp
 			(ref "C27")
 			(value "2.2µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 2.2UF 25V X5R 0805")
 			(fields
 				(field
@@ -2653,7 +2653,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2719,7 +2719,7 @@
 		(comp
 			(ref "C28")
 			(value "2.2µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 2.2UF 25V X5R 0805")
 			(fields
 				(field
@@ -2731,7 +2731,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2797,7 +2797,7 @@
 		(comp
 			(ref "C29")
 			(value "2.2µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 2.2UF 25V X5R 0805")
 			(fields
 				(field
@@ -2809,7 +2809,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2875,7 +2875,7 @@
 		(comp
 			(ref "C30")
 			(value "1µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 1UF 25V X7R 0805")
 			(fields
 				(field
@@ -2887,7 +2887,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -3193,13 +3193,13 @@
 		(comp
 			(ref "C35")
 			(value "1nF")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 1000PF 100V X7R 0805")
 			(fields
 				(field
 					(name "Manufacturer") "CC0805KRX7R0BB102")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -3253,13 +3253,13 @@
 		(comp
 			(ref "C36")
 			(value "1nF")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 1000PF 100V X7R 0805")
 			(fields
 				(field
 					(name "Manufacturer") "CC0805KRX7R0BB102")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -3313,13 +3313,13 @@
 		(comp
 			(ref "C37")
 			(value "1nF")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 1000PF 100V X7R 0805")
 			(fields
 				(field
 					(name "Manufacturer") "CC0805KRX7R0BB102")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -3373,13 +3373,13 @@
 		(comp
 			(ref "C38")
 			(value "1nF")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 1000PF 100V X7R 0805")
 			(fields
 				(field
 					(name "Manufacturer") "CC0805KRX7R0BB102")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -4215,7 +4215,7 @@
 			(ref "C52")
 			(value "22µF/10V")
 			(footprint "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A")
-			(description "CAP Tantalum,22µF/10V Ultra-low ESR")
+			(description "22µF 10V ±10% MnO2 tantalum, Case A 3216")
 			(fields
 				(field
 					(name "Manufacturer") "T491A226K010AT")
@@ -4225,7 +4225,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "CAP Tantalum,22µF/10V Ultra-low ESR")
+					(name "Description") "22µF 10V ±10% MnO2 tantalum, Case A 3216")
 			)
 			(libsource
 				(lib "Device")
@@ -6078,7 +6078,7 @@
 		(comp
 			(ref "C83")
 			(value "10µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 10UF 25V X5R 0805")
 			(fields
 				(field
@@ -6090,7 +6090,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -6216,7 +6216,7 @@
 		(comp
 			(ref "C85")
 			(value "10µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 10UF 25V X5R 0805")
 			(fields
 				(field
@@ -6228,7 +6228,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -6354,7 +6354,7 @@
 		(comp
 			(ref "C87")
 			(value "10µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 10UF 25V X5R 0805")
 			(fields
 				(field
@@ -6366,7 +6366,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -6492,7 +6492,7 @@
 		(comp
 			(ref "C89")
 			(value "10µF/25V")
-			(footprint "ProtoFlow.pretty:C_0805_2012Metric")
+			(footprint "My_Library:C_0805_2012Metric")
 			(description "CAP CER 10UF 25V X5R 0805")
 			(fields
 				(field
@@ -6504,7 +6504,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:C_0805_2012Metric")
+					(name "Footprint") "My_Library:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -6690,18 +6690,18 @@
 		(comp
 			(ref "C92")
 			(value "220µ/25V")
-			(footprint "ProtoFlow.pretty:CP_Elec_8x10")
-			(description "CAP ALUM POLY 220UF 20% 25V SMD")
+			(footprint "My_Library:CP_Elec_8x10")
+			(description "220µF 25V ±20% Hybrid Aluminum Polymer")
 			(fields
 				(field
 					(name "Manufacturer") "EEH-ZA1E221P")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:CP_Elec_8x10")
+					(name "Footprint") "My_Library:CP_Elec_8x10")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "CAP ALUM POLY 220UF 20% 25V SMD")
+					(name "Description") "220µF 25V ±20% Hybrid Aluminum Polymer")
 			)
 			(libsource
 				(lib "Device")
@@ -6810,18 +6810,18 @@
 		(comp
 			(ref "C94")
 			(value "220µ/25V")
-			(footprint "ProtoFlow.pretty:CP_Elec_8x10")
-			(description "CAP ALUM POLY 220UF 20% 25V SMD")
+			(footprint "My_Library:CP_Elec_8x10")
+			(description "220µF 25V ±20% Hybrid Aluminum Polymer")
 			(fields
 				(field
 					(name "Manufacturer") "EEH-ZA1E221P")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:CP_Elec_8x10")
+					(name "Footprint") "My_Library:CP_Elec_8x10")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "CAP ALUM POLY 220UF 20% 25V SMD")
+					(name "Description") "220µF 25V ±20% Hybrid Aluminum Polymer")
 			)
 			(libsource
 				(lib "Device")
@@ -6930,18 +6930,18 @@
 		(comp
 			(ref "C96")
 			(value "220µ/25V")
-			(footprint "ProtoFlow.pretty:CP_Elec_8x10")
-			(description "CAP ALUM POLY 220UF 20% 25V SMD")
+			(footprint "My_Library:CP_Elec_8x10")
+			(description "220µF 25V ±20% Hybrid Aluminum Polymer")
 			(fields
 				(field
 					(name "Manufacturer") "EEH-ZA1E221P")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:CP_Elec_8x10")
+					(name "Footprint") "My_Library:CP_Elec_8x10")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "CAP ALUM POLY 220UF 20% 25V SMD")
+					(name "Description") "220µF 25V ±20% Hybrid Aluminum Polymer")
 			)
 			(libsource
 				(lib "Device")
@@ -7050,7 +7050,7 @@
 		(comp
 			(ref "D2")
 			(value "PMEG4030EP,115")
-			(footprint "ProtoFlow.pretty:D_SOD-128")
+			(footprint "My_Library:D_SOD-128")
 			(description "DIODE SCHOTTKY 40V 3A SOD128")
 			(fields
 				(field
@@ -7062,7 +7062,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:D_SOD-128")
+					(name "Footprint") "My_Library:D_SOD-128")
 				(field
 					(name "Datasheet")
 				)
@@ -7128,7 +7128,7 @@
 		(comp
 			(ref "JP1")
 			(value "SolderJumper_2_Open")
-			(footprint "ProtoFlow.pretty:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+			(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 			(description "Solder Jumper, 2-pole,after test close")
 			(fields
 				(field
@@ -7136,7 +7136,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+					(name "Footprint") "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -7200,7 +7200,7 @@
 		(comp
 			(ref "JP2")
 			(value "PWR_EN")
-			(footprint "ProtoFlow.pretty:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+			(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 			(description "Solder Jumper, 2-pole,after test should be close")
 			(fields
 				(field
@@ -7208,7 +7208,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+					(name "Footprint") "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -7272,7 +7272,7 @@
 		(comp
 			(ref "L1")
 			(value "4.7µH/2.3A/2.7A")
-			(footprint "ProtoFlow.pretty:L_Taiyo-Yuden_NR-50xx")
+			(footprint "My_Library:L_Taiyo-Yuden_NR-50xx")
 			(description "FIXED IND 4.7UH 2.3A 55.9MOHM SM")
 			(fields
 				(field
@@ -7284,7 +7284,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:L_Taiyo-Yuden_NR-50xx")
+					(name "Footprint") "My_Library:L_Taiyo-Yuden_NR-50xx")
 				(field
 					(name "Datasheet")
 				)
@@ -7350,7 +7350,7 @@
 		(comp
 			(ref "L2")
 			(value "220nH")
-			(footprint "ProtoFlow.pretty:IFLR-4031GC-01-8x10")
+			(footprint "My_Library:IFLR-4031GC-01-8x10")
 			(description "FIXED IND 220NH 79A 0.17MOHM SMD")
 			(fields
 				(field
@@ -7362,7 +7362,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:IFLR-4031GC-01-8x10")
+					(name "Footprint") "My_Library:IFLR-4031GC-01-8x10")
 				(field
 					(name "Datasheet")
 				)
@@ -7428,7 +7428,7 @@
 		(comp
 			(ref "L3")
 			(value "220nH")
-			(footprint "ProtoFlow.pretty:IFLR-4031GC-01-8x10")
+			(footprint "My_Library:IFLR-4031GC-01-8x10")
 			(description "FIXED IND 220NH 79A 0.17MOHM SMD")
 			(fields
 				(field
@@ -7440,7 +7440,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:IFLR-4031GC-01-8x10")
+					(name "Footprint") "My_Library:IFLR-4031GC-01-8x10")
 				(field
 					(name "Datasheet")
 				)
@@ -7506,7 +7506,7 @@
 		(comp
 			(ref "L4")
 			(value "220nH")
-			(footprint "ProtoFlow.pretty:IFLR-4031GC-01-8x10")
+			(footprint "My_Library:IFLR-4031GC-01-8x10")
 			(description "FIXED IND 220NH 79A 0.17MOHM SMD")
 			(fields
 				(field
@@ -7518,7 +7518,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:IFLR-4031GC-01-8x10")
+					(name "Footprint") "My_Library:IFLR-4031GC-01-8x10")
 				(field
 					(name "Datasheet")
 				)
@@ -7584,7 +7584,7 @@
 		(comp
 			(ref "L5")
 			(value "220nH")
-			(footprint "ProtoFlow.pretty:IFLR-4031GC-01-8x10")
+			(footprint "My_Library:IFLR-4031GC-01-8x10")
 			(description "FIXED IND 220NH 79A 0.17MOHM SMD")
 			(fields
 				(field
@@ -7596,7 +7596,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:IFLR-4031GC-01-8x10")
+					(name "Footprint") "My_Library:IFLR-4031GC-01-8x10")
 				(field
 					(name "Datasheet")
 				)
@@ -7662,14 +7662,14 @@
 		(comp
 			(ref "R1")
 			(value "39.2k")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 39.2K OHM 1% 1/8W 0805")
 			(fields
 				(field
 					(name "Manufacturer")
 				)
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -7723,7 +7723,7 @@
 		(comp
 			(ref "R2")
 			(value "100")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 100 OHM 1% 1/8W 0805")
 			(fields
 				(field
@@ -7735,7 +7735,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -7801,7 +7801,7 @@
 		(comp
 			(ref "R3")
 			(value "100")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 100 OHM 1% 1/8W 0805")
 			(fields
 				(field
@@ -7813,7 +7813,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -7879,14 +7879,14 @@
 		(comp
 			(ref "R4")
 			(value "100k")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 100K OHM 1% 1/8W 0805")
 			(fields
 				(field
 					(name "Manufacturer")
 				)
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -7940,7 +7940,7 @@
 		(comp
 			(ref "R5")
 			(value "121k")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 121K OHM 1% 1/8W 0805")
 			(fields
 				(field
@@ -7952,7 +7952,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8018,7 +8018,7 @@
 		(comp
 			(ref "R6")
 			(value "8.06k")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 8.06K OHM 1% 1/8W 0805")
 			(fields
 				(field
@@ -8030,7 +8030,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8096,7 +8096,7 @@
 		(comp
 			(ref "R7")
 			(value "84.5k")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 84.5K OHM 1% 1/8W 0805")
 			(fields
 				(field
@@ -8108,7 +8108,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8174,7 +8174,7 @@
 		(comp
 			(ref "R8")
 			(value "16.2k")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 16.2K OHM 1% 1/8W 0805")
 			(fields
 				(field
@@ -8186,7 +8186,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8252,7 +8252,7 @@
 		(comp
 			(ref "R9")
 			(value "2.55k")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 2.55K OHM 1% 1/8W 0805")
 			(fields
 				(field
@@ -8264,7 +8264,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8384,7 +8384,7 @@
 		(comp
 			(ref "R11")
 			(value "2.2R/0.5W")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(fields
 				(field
 					(name "Manufacturer") "CRCW08052R20FKEAHP")
@@ -8393,7 +8393,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8456,7 +8456,7 @@
 		(comp
 			(ref "R12")
 			(value "2.2R/0.5W")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(fields
 				(field
 					(name "Manufacturer") "CRCW08052R20FKEAHP")
@@ -8465,7 +8465,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8528,7 +8528,7 @@
 		(comp
 			(ref "R13")
 			(value "10k")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 10K OHM 1% 1/8W 0805")
 			(fields
 				(field
@@ -8540,7 +8540,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8606,7 +8606,7 @@
 		(comp
 			(ref "R14")
 			(value "16.5k 1%")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES SMD 16.5K OHM 1% 1/8W 0805")
 			(fields
 				(field
@@ -8618,7 +8618,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8684,7 +8684,7 @@
 		(comp
 			(ref "R15")
 			(value "24.3k 1%")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 24.3K OHM 1% 1/8W 0805")
 			(fields
 				(field
@@ -8696,7 +8696,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8762,7 +8762,7 @@
 		(comp
 			(ref "R16")
 			(value "10k")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 10K OHM 1% 1/8W 0805")
 			(fields
 				(field
@@ -8774,7 +8774,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8840,7 +8840,7 @@
 		(comp
 			(ref "R17")
 			(value "10k")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 10K OHM 1% 1/8W 0805")
 			(fields
 				(field
@@ -8852,7 +8852,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8918,7 +8918,7 @@
 		(comp
 			(ref "R18")
 			(value "1R/0.5W")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES SMD 1 OHM 1% 1/2W 0805")
 			(fields
 				(field
@@ -8930,7 +8930,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8996,7 +8996,7 @@
 		(comp
 			(ref "R19")
 			(value "1R/0.5W")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES SMD 1 OHM 1% 1/2W 0805")
 			(fields
 				(field
@@ -9008,7 +9008,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9074,7 +9074,7 @@
 		(comp
 			(ref "R20")
 			(value "1R/0.5W")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES SMD 1 OHM 1% 1/2W 0805")
 			(fields
 				(field
@@ -9086,7 +9086,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9152,7 +9152,7 @@
 		(comp
 			(ref "R21")
 			(value "1R/0.5W")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES SMD 1 OHM 1% 1/2W 0805")
 			(fields
 				(field
@@ -9164,7 +9164,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9230,7 +9230,7 @@
 		(comp
 			(ref "R22")
 			(value "1R/0.5W")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES SMD 1 OHM 1% 1/2W 0805")
 			(fields
 				(field
@@ -9242,7 +9242,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9308,7 +9308,7 @@
 		(comp
 			(ref "R23")
 			(value "1R/0.5W")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES SMD 1 OHM 1% 1/2W 0805")
 			(fields
 				(field
@@ -9320,7 +9320,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9386,7 +9386,7 @@
 		(comp
 			(ref "R24")
 			(value "1R/0.5W")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES SMD 1 OHM 1% 1/2W 0805")
 			(fields
 				(field
@@ -9398,7 +9398,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9464,7 +9464,7 @@
 		(comp
 			(ref "R25")
 			(value "1R/0.5W")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES SMD 1 OHM 1% 1/2W 0805")
 			(fields
 				(field
@@ -9476,7 +9476,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9542,7 +9542,7 @@
 		(comp
 			(ref "R26")
 			(value "0")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 0 OHM JUMPER 1/8W 0805")
 			(fields
 				(field
@@ -9556,7 +9556,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9626,7 +9626,7 @@
 		(comp
 			(ref "R27")
 			(value "0")
-			(footprint "ProtoFlow.pretty:R_0805_2012Metric")
+			(footprint "My_Library:R_0805_2012Metric")
 			(description "RES 0 OHM JUMPER 1/8W 0805")
 			(fields
 				(field
@@ -9640,7 +9640,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:R_0805_2012Metric")
+					(name "Footprint") "My_Library:R_0805_2012Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9710,14 +9710,14 @@
 		(comp
 			(ref "TP1")
 			(value "5V")
-			(footprint "ProtoFlow.pretty:TestPoint_Pad_2.0x2.0mm")
+			(footprint "qaxe:TestPoint_Pad_2.0x2.0mm")
 			(fields
 				(field
 					(name "Distributor") "-")
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:TestPoint_Pad_2.0x2.0mm")
+					(name "Footprint") "qaxe:TestPoint_Pad_2.0x2.0mm")
 				(field
 					(name "Datasheet")
 				)
@@ -9779,7 +9779,7 @@
 		(comp
 			(ref "U1")
 			(value "AP3211")
-			(footprint "ProtoFlow.pretty:SOT-23-6")
+			(footprint "My_Library:SOT-23-6")
 			(description "IC REG BUCK ADJ 1.5A SOT23-6")
 			(fields
 				(field
@@ -9791,7 +9791,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:SOT-23-6")
+					(name "Footprint") "My_Library:SOT-23-6")
 				(field
 					(name "Datasheet")
 				)
@@ -9861,14 +9861,14 @@
 		(comp
 			(ref "U2")
 			(value "TPS53647")
-			(footprint "ProtoFlow.pretty:Texas_RHA0040B_VQFN-40-1EP_6x6mm_P0.5mm_EP4.15x4.15mm_ThermalVias")
+			(footprint "My_Library:LQFP-48_7x7mm_P0.5mm")
 			(fields
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
 					(name "Manufacturer") "296-42281-1-ND")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:Texas_RHA0040B_VQFN-40-1EP_6x6mm_P0.5mm_EP4.15x4.15mm_ThermalVias")
+					(name "Footprint") "My_Library:LQFP-48_7x7mm_P0.5mm")
 				(field
 					(name "Datasheet")
 				)
@@ -10036,7 +10036,7 @@
 		(comp
 			(ref "U3")
 			(value "MCP1824T-0802E")
-			(footprint "ProtoFlow.pretty:SOT-23-5")
+			(footprint "My_Library:SOT-23-5")
 			(datasheet "https://ww1.microchip.com/downloads/en/DeviceDoc/22070a.pdf")
 			(description "IC REG LINEAR 0.8V 300MA SOT23-5")
 			(fields
@@ -10049,7 +10049,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:SOT-23-5")
+					(name "Footprint") "My_Library:SOT-23-5")
 				(field
 					(name "Datasheet") "https://ww1.microchip.com/downloads/en/DeviceDoc/22070a.pdf")
 				(field
@@ -10115,7 +10115,7 @@
 		(comp
 			(ref "U4")
 			(value "MCP1824T-1202E")
-			(footprint "ProtoFlow.pretty:SOT-23-5")
+			(footprint "My_Library:SOT-23-5")
 			(datasheet "https://ww1.microchip.com/downloads/en/DeviceDoc/22070a.pdf")
 			(description "IC REG LINEAR 1.2V 300MA SOT23-5")
 			(fields
@@ -10128,7 +10128,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:SOT-23-5")
+					(name "Footprint") "My_Library:SOT-23-5")
 				(field
 					(name "Datasheet") "https://ww1.microchip.com/downloads/en/DeviceDoc/22070a.pdf")
 				(field
@@ -10194,7 +10194,7 @@
 		(comp
 			(ref "U5")
 			(value "CSD95472Q5MC")
-			(footprint "ProtoFlow.pretty:CSD95472-SON-5x6")
+			(footprint "My_Library:CSD95472-SON-5x6")
 			(description "IC SYNC BUCK 60A 12VSON")
 			(fields
 				(field
@@ -10206,7 +10206,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:CSD95472-SON-5x6")
+					(name "Footprint") "My_Library:CSD95472-SON-5x6")
 				(field
 					(name "Datasheet")
 				)
@@ -10297,7 +10297,7 @@
 		(comp
 			(ref "U6")
 			(value "CSD95472Q5MC")
-			(footprint "ProtoFlow.pretty:CSD95472-SON-5x6")
+			(footprint "My_Library:CSD95472-SON-5x6")
 			(description "IC SYNC BUCK 60A 12VSON")
 			(fields
 				(field
@@ -10309,7 +10309,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:CSD95472-SON-5x6")
+					(name "Footprint") "My_Library:CSD95472-SON-5x6")
 				(field
 					(name "Datasheet")
 				)
@@ -10400,7 +10400,7 @@
 		(comp
 			(ref "U7")
 			(value "CSD95472Q5MC")
-			(footprint "ProtoFlow.pretty:CSD95472-SON-5x6")
+			(footprint "My_Library:CSD95472-SON-5x6")
 			(description "IC SYNC BUCK 60A 12VSON")
 			(fields
 				(field
@@ -10412,7 +10412,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:CSD95472-SON-5x6")
+					(name "Footprint") "My_Library:CSD95472-SON-5x6")
 				(field
 					(name "Datasheet")
 				)
@@ -10503,7 +10503,7 @@
 		(comp
 			(ref "U8")
 			(value "CSD95472Q5MC")
-			(footprint "ProtoFlow.pretty:CSD95472-SON-5x6")
+			(footprint "My_Library:CSD95472-SON-5x6")
 			(description "IC SYNC BUCK 60A 12VSON")
 			(fields
 				(field
@@ -10515,7 +10515,7 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
-					(name "Footprint") "ProtoFlow.pretty:CSD95472-SON-5x6")
+					(name "Footprint") "My_Library:CSD95472-SON-5x6")
 				(field
 					(name "Datasheet")
 				)

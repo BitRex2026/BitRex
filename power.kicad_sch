@@ -5068,22 +5068,10 @@
 		(uuid "73b8b8a2-aba0-4ac9-9af6-5580ebaac661")
 	)
 	(junction
-		(at 313.69 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "75e11a9e-f40c-44b7-9aa4-4444bc875e75")
-	)
-	(junction
 		(at 290.83 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78fc0dbb-77b7-4ca0-9ca0-382b0b6f904d")
-	)
-	(junction
-		(at 313.69 179.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "79378650-86c2-432f-a44a-801be6733f00")
 	)
 	(junction
 		(at 128.27 46.99)
@@ -5284,12 +5272,6 @@
 		(uuid "a762febe-ac57-46a9-af63-047906343e41")
 	)
 	(junction
-		(at 306.07 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aadd71ac-af88-4e5e-94b9-55be638d6aa5")
-	)
-	(junction
 		(at 280.67 255.27)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5306,12 +5288,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0285cce-4cba-495f-a223-90e26616c7df")
-	)
-	(junction
-		(at 306.07 196.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b310d30a-9c00-4be4-9ac0-a477d43b5dae")
 	)
 	(junction
 		(at 300.99 208.28)
@@ -5488,12 +5464,6 @@
 		(uuid "e50ba652-39d2-4862-b355-049273e8e2a9")
 	)
 	(junction
-		(at 306.07 226.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e5523b79-0a3d-4682-8dd9-7b7a58ebf081")
-	)
-	(junction
 		(at 203.2 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5546,12 +5516,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa9d65cd-39c3-4fcc-948f-39a46d79c9d1")
-	)
-	(junction
-		(at 313.69 208.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fc73b9ea-dfd6-46b5-943f-11065b63bbdd")
 	)
 	(junction
 		(at 81.28 113.03)
@@ -7109,16 +7073,6 @@
 	)
 	(wire
 		(pts
-			(xy 306.07 226.06) (xy 316.23 226.06)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "4c074ee6-46a2-46b3-9b06-4c8dcc9c4fc9")
-	)
-	(wire
-		(pts
 			(xy 199.39 107.95) (xy 207.01 107.95)
 		)
 		(stroke
@@ -8309,16 +8263,6 @@
 	)
 	(wire
 		(pts
-			(xy 306.07 196.85) (xy 316.23 196.85)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "8c43a0f4-2258-484f-a069-953a533bda9d")
-	)
-	(wire
-		(pts
 			(xy 300.99 220.98) (xy 300.99 226.06)
 		)
 		(stroke
@@ -8396,16 +8340,6 @@
 			(type solid)
 		)
 		(uuid "8ec181fa-92c5-4395-bb31-fa202a5df8c4")
-	)
-	(wire
-		(pts
-			(xy 306.07 167.64) (xy 316.23 167.64)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "8efcb079-2afd-4078-a4ae-ade6ba54ba97")
 	)
 	(wire
 		(pts
@@ -8716,16 +8650,6 @@
 			(type default)
 		)
 		(uuid "9d274cdb-bea0-4c42-9a42-08f434528f74")
-	)
-	(wire
-		(pts
-			(xy 313.69 179.07) (xy 316.23 179.07)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "9d37f3b1-36e2-451e-b730-12d10fad0aaa")
 	)
 	(wire
 		(pts
@@ -9729,16 +9653,6 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 208.28) (xy 316.23 208.28)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "d8e6e9bf-1d7a-4401-b147-4c469192a4d7")
-	)
-	(wire
-		(pts
 			(xy 232.41 195.58) (xy 238.76 195.58)
 		)
 		(stroke
@@ -10286,16 +10200,6 @@
 			(type solid)
 		)
 		(uuid "f083d9df-d4a8-4024-beb9-d2142584b211")
-	)
-	(wire
-		(pts
-			(xy 313.69 149.86) (xy 316.23 149.86)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "f0fd93c2-6c52-4029-bc79-530078311115")
 	)
 	(wire
 		(pts
@@ -11186,7 +11090,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP Tantalum,22µF/10V Ultra-low ESR"
+		(property "Description" "22µF 10V ±10% MnO2 tantalum, Case A 3216"
 			(at 280.67 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -11255,7 +11159,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 88.9 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -11459,7 +11363,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 201.93 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11681,7 +11585,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 43.18 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11907,7 +11811,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 88.9 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -12315,7 +12219,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 50.8 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -12634,7 +12538,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 190.5 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -13047,7 +12951,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:Wuerth_REDCUBE-THR_WP-THRBU_74650194_THR"
+		(property "Footprint" "TerminalBlock_Wuerth:Wuerth_REDCUBE-THR_WP-THRBU_74650194_THR"
 			(at 339.09 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -13184,7 +13088,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:CSD95472-SON-5x6"
+		(property "Footprint" "My_Library:CSD95472-SON-5x6"
 			(at 219.71 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -13348,7 +13252,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 340.36 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -13752,7 +13656,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 48.26 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -14415,7 +14319,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 347.98 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -14546,7 +14450,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 187.96 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -14675,7 +14579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 152.4 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -14971,7 +14875,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:CSD95472-SON-5x6"
+		(property "Footprint" "My_Library:CSD95472-SON-5x6"
 			(at 219.71 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -15323,7 +15227,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 332.74 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -16089,7 +15993,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:CSD95472-SON-5x6"
+		(property "Footprint" "My_Library:CSD95472-SON-5x6"
 			(at 219.71 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -16442,7 +16346,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 243.84 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -16721,7 +16625,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 191.77 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -16853,7 +16757,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 243.84 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -17223,7 +17127,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 128.27 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -17540,7 +17444,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:Texas_RHA0040B_VQFN-40-1EP_6x6mm_P0.5mm_EP4.15x4.15mm_ThermalVias"
+		(property "Footprint" "My_Library:LQFP-48_7x7mm_P0.5mm"
 			(at 93.98 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -18238,7 +18142,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 71.12 254 0)
 			(hide yes)
 			(show_name no)
@@ -18651,7 +18555,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 123.19 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -18874,7 +18778,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:IFLR-4031GC-01-8x10"
+		(property "Footprint" "My_Library:IFLR-4031GC-01-8x10"
 			(at 248.92 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -19271,7 +19175,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 30.48 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -20117,7 +20021,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 203.2 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -20248,7 +20152,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 355.6 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -20566,7 +20470,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 26.67 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -20790,7 +20694,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 130.81 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -20919,7 +20823,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 119.38 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -22806,7 +22710,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 71.12 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -23123,7 +23027,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 203.2 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -23630,7 +23534,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 41.91 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -24103,7 +24007,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 86.36 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -24517,7 +24421,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:CP_Elec_8x10"
+		(property "Footprint" "My_Library:CP_Elec_8x10"
 			(at 372.11 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -24539,7 +24443,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP ALUM POLY 220UF 20% 25V SMD"
+		(property "Description" "220µF 25V ±20% Hybrid Aluminum Polymer"
 			(at 372.11 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -25179,7 +25083,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 48.26 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -25311,7 +25215,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 71.12 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -25441,7 +25345,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 243.84 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -26019,7 +25923,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 64.77 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -26520,7 +26424,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 99.06 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -26638,7 +26542,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 119.38 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -27133,7 +27037,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:D_SOD-128"
+		(property "Footprint" "My_Library:D_SOD-128"
 			(at 58.42 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -27543,7 +27447,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:IFLR-4031GC-01-8x10"
+		(property "Footprint" "My_Library:IFLR-4031GC-01-8x10"
 			(at 247.65 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -27767,7 +27671,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 189.23 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -28365,7 +28269,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 243.84 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -28489,7 +28393,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 190.5 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -28619,7 +28523,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 241.3 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -28742,7 +28646,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 128.27 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -28871,7 +28775,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 71.12 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -29283,7 +29187,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 243.84 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -29594,7 +29498,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:L_Taiyo-Yuden_NR-50xx"
+		(property "Footprint" "My_Library:L_Taiyo-Yuden_NR-50xx"
 			(at 64.77 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -29818,7 +29722,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 132.08 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -30708,7 +30612,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 93.98 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -30921,7 +30825,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 58.42 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -31147,7 +31051,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:CP_Elec_8x10"
+		(property "Footprint" "My_Library:CP_Elec_8x10"
 			(at 382.27 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -31169,7 +31073,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP ALUM POLY 220UF 20% 25V SMD"
+		(property "Description" "220µF 25V ±20% Hybrid Aluminum Polymer"
 			(at 382.27 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -31239,7 +31143,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 48.26 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -31368,7 +31272,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:SOT-23-5"
+		(property "Footprint" "My_Library:SOT-23-5"
 			(at 149.86 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -31977,7 +31881,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 328.93 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -32213,7 +32117,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:Wuerth_REDCUBE-THR_WP-THRBU_74650194_THR"
+		(property "Footprint" "TerminalBlock_Wuerth:Wuerth_REDCUBE-THR_WP-THRBU_74650194_THR"
 			(at 341.63 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -32542,7 +32446,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 224.79 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -32855,7 +32759,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_1206_3216Metric"
+		(property "Footprint" "My_Library:C_1206_3216Metric"
 			(at 83.82 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -33170,7 +33074,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 334.01 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -33407,7 +33311,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 146.05 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -33631,7 +33535,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:CSD95472-SON-5x6"
+		(property "Footprint" "My_Library:CSD95472-SON-5x6"
 			(at 219.71 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -34076,7 +33980,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 203.2 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -34492,7 +34396,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:IFLR-4031GC-01-8x10"
+		(property "Footprint" "My_Library:IFLR-4031GC-01-8x10"
 			(at 248.92 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -34811,7 +34715,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 166.37 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -35125,7 +35029,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 241.3 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -35315,7 +35219,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 81.28 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -35997,7 +35901,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:SOT-23-5"
+		(property "Footprint" "My_Library:SOT-23-5"
 			(at 207.01 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -36135,7 +36039,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:SOT-23-6"
+		(property "Footprint" "My_Library:SOT-23-6"
 			(at 48.26 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -36460,7 +36364,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0805_2012Metric"
+		(property "Footprint" "My_Library:R_0805_2012Metric"
 			(at 43.18 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -36967,7 +36871,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:IFLR-4031GC-01-8x10"
+		(property "Footprint" "My_Library:IFLR-4031GC-01-8x10"
 			(at 248.92 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -37099,7 +37003,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 58.42 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -37412,7 +37316,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:CP_Elec_8x10"
+		(property "Footprint" "My_Library:CP_Elec_8x10"
 			(at 392.43 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -37434,7 +37338,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP ALUM POLY 220UF 20% 25V SMD"
+		(property "Description" "220µF 25V ±20% Hybrid Aluminum Polymer"
 			(at 392.43 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -38441,7 +38345,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 243.84 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -38534,7 +38438,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 64.77 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -38665,7 +38569,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:TestPoint_Pad_2.0x2.0mm"
+		(property "Footprint" "qaxe:TestPoint_Pad_2.0x2.0mm"
 			(at 71.12 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -39054,7 +38958,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0805_2012Metric"
+		(property "Footprint" "My_Library:C_0805_2012Metric"
 			(at 139.7 80.01 0)
 			(hide yes)
 			(show_name no)
