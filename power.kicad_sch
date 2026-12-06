@@ -17584,6 +17584,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "296-42281-1-ND"
+			(at 93.98 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "24"
 			(uuid "d0f4831a-b6d7-44a7-9d83-d2680dbc7c35")
 		)

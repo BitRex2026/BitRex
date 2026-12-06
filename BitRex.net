@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\006\\BitRex.kicad_sch")
-		(date "2026-12-06T19:10:09")
+		(date "2026-12-06T19:16:37")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -562,6 +562,8 @@
 			(description "Fuse")
 			(fields
 				(field
+					(name "Manufacturer") "F992-ND")
+				(field
 					(name "Footprint") "My_Library:Fuseholder_Blade_Mini_Keystone_3568")
 				(field
 					(name "Datasheet")
@@ -573,6 +575,10 @@
 				(lib "Device")
 				(part "Fuse")
 				(description "Fuse")
+			)
+			(property
+				(name "Manufacturer")
+				(value "F992-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -9860,6 +9866,8 @@
 				(field
 					(name "Protoflow_Source") "kicad")
 				(field
+					(name "Manufacturer") "296-42281-1-ND")
+				(field
 					(name "Footprint") "ProtoFlow.pretty:Texas_RHA0040B_VQFN-40-1EP_6x6mm_P0.5mm_EP4.15x4.15mm_ThermalVias")
 				(field
 					(name "Datasheet")
@@ -9876,6 +9884,10 @@
 			(property
 				(name "Protoflow_Source")
 				(value "kicad")
+			)
+			(property
+				(name "Manufacturer")
+				(value "296-42281-1-ND")
 			)
 			(property
 				(name "Sheetname")

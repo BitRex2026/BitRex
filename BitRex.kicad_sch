@@ -3525,6 +3525,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "F992-ND"
+			(at 43.18 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9497ca62-fa1f-4754-b556-5b278b379734")
 		)
